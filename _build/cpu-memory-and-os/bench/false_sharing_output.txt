@@ -1,0 +1,3 @@
+run 0: same line 1.397 s, 128 bytes apart 0.388 s, ratio 3.60x
+run 1: same line 1.345 s, 128 bytes apart 0.291 s, ratio 4.62x
+run 2: same line 1.449 s, 128 bytes apart 0.289 s, ratio 5.02x

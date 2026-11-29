@@ -1,0 +1,61 @@
+INFO (paraphrased quote, reviewed by hand): 03-out-of-order-execution-and-memory-level-parallelism.md [in-order-retire]: distractor not rebutted by a quote: Because the register file can only be written one instruction per cycl
+INFO (paraphrased quote, reviewed by hand): 04-branch-prediction-and-mispredictions.md [speculation-mitigations]: distractor not rebutted by a quote: Workloads whose data fits entirely in the L1 cache
+INFO (paraphrased quote, reviewed by hand): 04-branch-prediction-and-mispredictions.md [speculation-mitigations]: distractor not rebutted by a quote: Programs compiled ahead of time rather than just-in-time
+INFO (paraphrased quote, reviewed by hand): 01-cache-lines-and-locality.md [column-major-walk]: distractor not rebutted by a quote: Switch to a jagged `int[][]`, which is laid out column by column
+INFO (paraphrased quote, reviewed by hand): 01-cache-lines-and-locality.md [column-major-walk]: distractor not rebutted by a quote: Run the outer loop in parallel over columns
+INFO (paraphrased quote, reviewed by hand): 01-cache-lines-and-locality.md [blocked-transpose]: distractor not rebutted by a quote: Tiles reduce the number of elements that have to be copied between the
+INFO (paraphrased quote, reviewed by hand): 01-cache-lines-and-locality.md [blocked-transpose]: distractor not rebutted by a quote: Tiles let the hardware transpose 32 × 32 blocks in one instruction
+INFO (paraphrased quote, reviewed by hand): 02-pointer-chasing-versus-contiguous-arrays.md [linkedlist-queue]: distractor not rebutted by a quote: A `LinkedList<Job>` with a lock around each operation
+INFO (paraphrased quote, reviewed by hand): 03-array-of-structs-versus-struct-of-arrays.md [aos-still-fine]: distractor not rebutted by a quote: SoA will make this loop slower, because six separate arrays always nee
+INFO (paraphrased quote, reviewed by hand): 04-strides-prefetching-and-set-associativity.md [matrix-1024-slow]: distractor not rebutted by a quote: Power-of-two sizes disable the JIT's bounds-check elimination
+INFO (paraphrased quote, reviewed by hand): 04-strides-prefetching-and-set-associativity.md [prefetchable-patterns]: distractor not rebutted by a quote: Looking up keys at hash-randomized positions in a table
+INFO (paraphrased quote, reviewed by hand): 05-working-sets-and-numa.md [working-set-fit]: distractor not rebutted by a quote: L2, because 100,000 entries is a small table
+INFO (paraphrased quote, reviewed by hand): 01-mesi-and-cache-line-ownership.md [moesi-owned]: distractor not rebutted by a quote: Two cores can hold the same line in the Modified state at once
+INFO (paraphrased quote, reviewed by hand): 03-alignment-padding-and-struct-layout.md [pack-one-tradeoff]: distractor not rebutted by a quote: Garbage collection cannot move structs with `Pack = 1`
+INFO (paraphrased quote, reviewed by hand): 04-padding-hot-fields-and-ring-buffers.md [cached-head]: distractor not rebutted by a quote: The need for any memory-ordering guarantees between the two threads
+INFO (paraphrased quote, reviewed by hand): 04-padding-hot-fields-and-ring-buffers.md [overpadding]: distractor not rebutted by a quote: Data races are eliminated, because padded fields cannot be written con
+INFO (paraphrased quote, reviewed by hand): 04-padding-hot-fields-and-ring-buffers.md [worth-padding]: distractor not rebutted by a quote: A configuration value that all threads read and nobody writes after st
+INFO (paraphrased quote, reviewed by hand): 02-tlb-reach-and-huge-pages.md [entries-for-working-set]: distractor not rebutted by a quote: 16,777,216 with 2 MiB pages; 65,536 with 1 GiB pages
+INFO (paraphrased quote, reviewed by hand): 02-tlb-reach-and-huge-pages.md [entries-for-working-set]: distractor not rebutted by a quote: 32 with 2 MiB pages; 64 with 1 GiB pages
+INFO (paraphrased quote, reviewed by hand): 02-tlb-reach-and-huge-pages.md [entries-for-working-set]: distractor not rebutted by a quote: 32,768 with 2 MiB pages; 32,768 with 1 GiB pages
+INFO (paraphrased quote, reviewed by hand): 02-tlb-reach-and-huge-pages.md [tlb-bound-lookups]: distractor not rebutted by a quote: Shrink each entry from 64 bytes to 48 bytes
+INFO (paraphrased quote, reviewed by hand): 02-tlb-reach-and-huge-pages.md [tlb-bound-lookups]: distractor not rebutted by a quote: Switch the hash function to one with fewer collisions
+INFO (paraphrased quote, reviewed by hand): 04-fork-copy-on-write-and-overcommit.md [overcommit-success]: distractor not rebutted by a quote: The kernel transparently compresses the pages to make them fit
+INFO (paraphrased quote, reviewed by hand): 04-fork-copy-on-write-and-overcommit.md [spawn-without-copy]: distractor not rebutted by a quote: `fork` followed immediately by `exec`
+INFO (paraphrased quote, reviewed by hand): 05-stacks-heaps-and-context-switches.md [thread-per-request]: distractor not rebutted by a quote: Reduce each thread's stack size from 1 MB to 256 KB
+INFO (paraphrased quote, reviewed by hand): 05-stacks-heaps-and-context-switches.md [thread-per-request]: distractor not rebutted by a quote: Lower the scheduler's time slice so that threads rotate faster
+INFO (paraphrased quote, reviewed by hand): 05-stacks-heaps-and-context-switches.md [involuntary-switches]: distractor not rebutted by a quote: Its threads call `Thread.Sleep` frequently
+INFO (paraphrased quote, reviewed by hand): 01-races-data-races-and-atomic-rmw.md [what-is-a-data-race]: distractor not rebutted by a quote: Two threads read the same field `x` at the same time without a lock
+INFO (paraphrased quote, reviewed by hand): 01-races-data-races-and-atomic-rmw.md [what-is-a-data-race]: distractor not rebutted by a quote: Two threads each call `Interlocked.Increment` on the same field at the
+INFO (paraphrased quote, reviewed by hand): 01-races-data-races-and-atomic-rmw.md [check-then-act]: distractor not rebutted by a quote: The indexer setter is not atomic, so the dictionary becomes corrupted
+INFO (paraphrased quote, reviewed by hand): 01-races-data-races-and-atomic-rmw.md [check-then-act]: distractor not rebutted by a quote: `ContainsKey` returns stale results because it skips the lock
+INFO (paraphrased quote, reviewed by hand): 02-locks-futexes-spinlocks-and-convoys.md [futex-fast-path]: distractor not rebutted by a quote: One: only unlock needs the kernel, to wake waiters
+INFO (paraphrased quote, reviewed by hand): 02-locks-futexes-spinlocks-and-convoys.md [spinlock-oversubscribed]: distractor not rebutted by a quote: The spinning threads evict the critical section's code from the instru
+INFO (paraphrased quote, reviewed by hand): 02-locks-futexes-spinlocks-and-convoys.md [priority-inversion]: distractor not rebutted by a quote: Giving each thread its own copy of the protected data
+INFO (paraphrased quote, reviewed by hand): 02-locks-futexes-spinlocks-and-convoys.md [reduce-contention]: distractor not rebutted by a quote: Replacing every `lock` with a spinlock to avoid kernel calls
+INFO (paraphrased quote, reviewed by hand): 02-locks-futexes-spinlocks-and-convoys.md [reduce-contention]: distractor not rebutted by a quote: Increasing the number of worker threads
+INFO (paraphrased quote, reviewed by hand): 02-locks-futexes-spinlocks-and-convoys.md [reduce-contention]: distractor not rebutted by a quote: Making the lock strictly FIFO-fair
+INFO (paraphrased quote, reviewed by hand): 03-compare-and-swap-and-lock-freedom.md [gc-and-aba]: distractor not rebutted by a quote: Managed runtimes forbid lock-free algorithms on reference types
+INFO (paraphrased quote, reviewed by hand): 04-store-buffers-and-memory-ordering.md [sb-under-sc]: distractor not rebutted by a quote: `r1 == 1` and `r2 == 1`
+INFO (paraphrased quote, reviewed by hand): 04-store-buffers-and-memory-ordering.md [sb-under-sc]: distractor not rebutted by a quote: `r1 == 0` and `r2 == 1`
+INFO (paraphrased quote, reviewed by hand): 04-store-buffers-and-memory-ordering.md [sb-under-sc]: distractor not rebutted by a quote: `r1 == 1` and `r2 == 0`
+INFO (paraphrased quote, reviewed by hand): 04-store-buffers-and-memory-ordering.md [tso-allows]: distractor not rebutted by a quote: Yes: x86-64 may reorder the two stores with each other
+INFO (paraphrased quote, reviewed by hand): 04-store-buffers-and-memory-ordering.md [tso-allows]: distractor not rebutted by a quote: No: the cache-coherence protocol makes that result impossible
+INFO (paraphrased quote, reviewed by hand): 04-store-buffers-and-memory-ordering.md [tso-reorderings]: distractor not rebutted by a quote: Two stores may become visible to other cores in the opposite order
+INFO (paraphrased quote, reviewed by hand): 04-store-buffers-and-memory-ordering.md [tso-reorderings]: distractor not rebutted by a quote: Two loads may be satisfied in the opposite order as observed by other 
+INFO (paraphrased quote, reviewed by hand): 05-acquire-release-volatile-and-language-models.md [publish-pattern]: distractor not rebutted by a quote: Write `_data` with `Volatile.Write`; leave `_ready` as a plain field
+INFO (paraphrased quote, reviewed by hand): 05-acquire-release-volatile-and-language-models.md [publish-pattern]: distractor not rebutted by a quote: Put `Interlocked.MemoryBarrier()` only in the consumer
+INFO (paraphrased quote, reviewed by hand): 05-acquire-release-volatile-and-language-models.md [csharp-volatile-meaning]: distractor not rebutted by a quote: Compound operations such as `x++` become atomic
+INFO (paraphrased quote, reviewed by hand): 05-acquire-release-volatile-and-language-models.md [relaxed-counter]: distractor not rebutted by a quote: Yes, but only on x86-64, where relaxed is the same as sequentially con
+INFO (paraphrased quote, reviewed by hand): 02-blocking-readiness-and-completion-io.md [completion-model]: distractor not rebutted by a quote: Completion interfaces work only for files, readiness interfaces only f
+INFO (paraphrased quote, reviewed by hand): 03-the-page-cache-write-and-fsync.md [survives-power-loss]: distractor not rebutted by a quote: Opening the file with `O_DIRECT` and doing nothing else
+INFO (paraphrased quote, reviewed by hand): 03-the-page-cache-write-and-fsync.md [survives-power-loss]: distractor not rebutted by a quote: Waiting until `write()` returns successfully
+INFO (paraphrased quote, reviewed by hand): 04-crash-safe-file-replacement.md [cloud-volume-durability]: distractor not rebutted by a quote: No, because EBS volumes ignore `fsync` entirely
+INFO (paraphrased quote, reviewed by hand): 01-cpu-bound-versus-memory-bound-symptoms.md [branch-misses-filter]: distractor not rebutted by a quote: Convert the records to a struct-of-arrays layout to cut cache misses
+INFO (paraphrased quote, reviewed by hand): 01-cpu-bound-versus-memory-bound-symptoms.md [hash-join-fixes]: distractor not rebutted by a quote: Vectorize the key comparison with SIMD
+INFO (paraphrased quote, reviewed by hand): 01-cpu-bound-versus-memory-bound-symptoms.md [hash-join-fixes]: distractor not rebutted by a quote: Add independent accumulators to the probe loop
+INFO (paraphrased quote, reviewed by hand): 01-cpu-bound-versus-memory-bound-symptoms.md [hash-join-fixes]: distractor not rebutted by a quote: Raise the process's scheduling priority
+INFO (paraphrased quote, reviewed by hand): 02-contention-and-system-time-symptoms.md [cfs-throttling]: distractor not rebutted by a quote: The garbage collector stops the process for 90 ms every period
+INFO (paraphrased quote, reviewed by hand): 03-durability-and-tail-latency-incidents.md [lost-acks-power-cut]: distractor not rebutted by a quote: The messages were in the L3 cache, which is volatile
+0 structural error(s)
+59 flag(s)

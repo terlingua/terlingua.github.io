@@ -1,0 +1,1 @@
+correct strictly longest: 19/186 = 10%

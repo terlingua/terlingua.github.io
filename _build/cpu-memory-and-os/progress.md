@@ -1,0 +1,47 @@
+# Progress — cpu-memory-and-os
+
+- [x] _build/cpu-memory-and-os/plan.md
+- [x] _build/cpu-memory-and-os/NOTES.md
+- [x] book.yml
+- [x] 01-latency-scales-and-cpu-pipeline-realities/chapter.yml
+- [x] 01-latency-scales-and-cpu-pipeline-realities/01-the-latency-hierarchy.md
+- [x] 01-latency-scales-and-cpu-pipeline-realities/02-pipelining-and-superscalar-execution.md
+- [x] 01-latency-scales-and-cpu-pipeline-realities/03-out-of-order-execution-and-memory-level-parallelism.md
+- [x] 01-latency-scales-and-cpu-pipeline-realities/04-branch-prediction-and-mispredictions.md
+- [x] 01-latency-scales-and-cpu-pipeline-realities/05-simd-data-level-parallelism.md
+- [x] 02-cpu-caches-and-memory-layout/chapter.yml
+- [x] 02-cpu-caches-and-memory-layout/01-cache-lines-and-locality.md
+- [x] 02-cpu-caches-and-memory-layout/02-pointer-chasing-versus-contiguous-arrays.md
+- [x] 02-cpu-caches-and-memory-layout/03-array-of-structs-versus-struct-of-arrays.md
+- [x] 02-cpu-caches-and-memory-layout/04-strides-prefetching-and-set-associativity.md
+- [x] 02-cpu-caches-and-memory-layout/05-working-sets-and-numa.md
+- [x] 03-cache-coherence-false-sharing-and-alignment/chapter.yml
+- [x] 03-cache-coherence-false-sharing-and-alignment/01-mesi-and-cache-line-ownership.md
+- [x] 03-cache-coherence-false-sharing-and-alignment/02-false-sharing.md
+- [x] 03-cache-coherence-false-sharing-and-alignment/03-alignment-padding-and-struct-layout.md
+- [x] 03-cache-coherence-false-sharing-and-alignment/04-padding-hot-fields-and-ring-buffers.md
+- [x] 04-virtual-memory-pages-and-processes/chapter.yml
+- [x] 04-virtual-memory-pages-and-processes/01-address-translation-and-page-tables.md
+- [x] 04-virtual-memory-pages-and-processes/02-tlb-reach-and-huge-pages.md
+- [x] 04-virtual-memory-pages-and-processes/03-page-faults-mmap-and-the-page-cache.md
+- [x] 04-virtual-memory-pages-and-processes/04-fork-copy-on-write-and-overcommit.md
+- [x] 04-virtual-memory-pages-and-processes/05-stacks-heaps-and-context-switches.md
+- [x] 05-synchronization-atomics-and-memory-models/chapter.yml
+- [x] 05-synchronization-atomics-and-memory-models/01-races-data-races-and-atomic-rmw.md
+- [x] 05-synchronization-atomics-and-memory-models/02-locks-futexes-spinlocks-and-convoys.md
+- [x] 05-synchronization-atomics-and-memory-models/03-compare-and-swap-and-lock-freedom.md
+- [x] 05-synchronization-atomics-and-memory-models/04-store-buffers-and-memory-ordering.md
+- [x] 05-synchronization-atomics-and-memory-models/05-acquire-release-volatile-and-language-models.md
+- [x] 06-system-calls-io-models-and-storage-durability/chapter.yml
+- [x] 06-system-calls-io-models-and-storage-durability/01-system-calls-mode-switches-and-the-vdso.md
+- [x] 06-system-calls-io-models-and-storage-durability/02-blocking-readiness-and-completion-io.md
+- [x] 06-system-calls-io-models-and-storage-durability/03-the-page-cache-write-and-fsync.md
+- [x] 06-system-calls-io-models-and-storage-durability/04-crash-safe-file-replacement.md
+- [x] 07-cross-chapter-review-and-performance-diagnosis/chapter.yml
+- [x] 07-cross-chapter-review-and-performance-diagnosis/01-cpu-bound-versus-memory-bound-symptoms.md
+- [x] 07-cross-chapter-review-and-performance-diagnosis/02-contention-and-system-time-symptoms.md
+- [x] 07-cross-chapter-review-and-performance-diagnosis/03-durability-and-tail-latency-incidents.md
+- [x] validate.py run clean
+- [x] check_math.py run clean
+- [x] question audit
+- [x] REPORT.md
