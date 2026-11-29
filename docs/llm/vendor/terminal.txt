@@ -1,25 +1,25 @@
-kushal@fedora:~/src/kotlin/terlingua-android$ cd /home/kushal/src/dotnet/terlingua/; time du -sh .; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
-447M	.
+kushal@fedora:~/src/dotnet/terlingua$ cd /home/kushal/src/dotnet/terlingua/; time du -sh .; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
+450M	.
 
-real	0m0.054s
-user	0m0.007s
-sys	0m0.034s
+real	0m0.033s
+user	0m0.003s
+sys	0m0.029s
 
-real	0m6.331s
-user	0m10.857s
-sys	0m0.715s
-Restore complete (0.2s)
+real	0m5.397s
+user	0m10.875s
+sys	0m0.614s
+Restore complete (0.1s)
 
-Build succeeded in 0.2s
+Build succeeded in 0.1s
 
-real	0m0.348s
-user	0m0.091s
-sys	0m0.036s
+real	0m0.251s
+user	0m0.089s
+sys	0m0.035s
 Content directory: content/blog
 Output directory:  src/ObserverMagazine.Web/wwwroot
 Authors directory: content/authors
 Books directory:   content/books
-Publish before:    2026-11-29 00:04:24 UTC
+Publish before:    2026-11-29 00:11:31 UTC
 Found 3 author profile(s)
   Loaded author: kushal (kushal)
   Loaded author: abraham-lincoln (Abraham Lincoln)
@@ -96,22 +96,22 @@ Wrote book data: src/ObserverMagazine.Web/wwwroot/book-data (27 books)
 Content processing complete.
 Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
 Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
-tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (713ms)
-tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (901ms)
+tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (682ms)
+tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (836ms)
 
 Test run summary: Passed!
-  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (713ms)
-  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (901ms)
+  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (682ms)
+  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (836ms)
 
   total: 169
   failed: 0
   succeeded: 169
   skipped: 0
-  duration: 1s 079ms
+  duration: 997ms
 
-real	0m6.411s
-user	0m3.319s
-sys	0m0.472s
+real	0m4.084s
+user	0m3.229s
+sys	0m0.397s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -144,9 +144,9 @@ Project 'ObserverMagazine.ContentProcessor' has the following package references
 
 (A) : Auto-referenced package.
 
-real	0m1.326s
-user	0m1.069s
-sys	0m0.253s
+real	0m1.282s
+user	0m1.065s
+sys	0m0.239s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -159,9 +159,9 @@ The given project `ObserverMagazine.Integration.Tests` has no updates given the 
 The given project `ObserverMagazine.Web.Tests` has no updates given the current sources.
 The given project `ObserverMagazine.ContentProcessor` has no updates given the current sources.
 
-real	0m2.526s
-user	0m1.499s
-sys	0m0.318s
+real	0m1.428s
+user	0m1.178s
+sys	0m0.269s
 Wrote /home/kushal/src/dotnet/terlingua/docs/llm/dump.txt: 2081691 bytes, ~520422 tokens
   text files: 292, book files summarized: 1607, path only: 3
   largest:
@@ -176,7 +176,7 @@ Wrote /home/kushal/src/dotnet/terlingua/docs/llm/dump.txt: 2081691 bytes, ~52042
        18743  _build/relational-sql-and-transactions/src/07-cross-chapter-review-and-debugging/03-schedule-anomaly-puzzles.md
        18020  _build/relational-sql-and-transactions/src/06-transaction-anomalies-and-isolation-levels/02-lost-update-read-skew-write-skew.md
 
-real	0m19.951s
-user	0m2.325s
-sys	0m2.603s
+real	0m4.422s
+user	0m2.359s
+sys	0m2.569s
 kushal@fedora:~/src/dotnet/terlingua$ 
