@@ -1,0 +1,45 @@
+# Progress — applied-cryptography-failure-modes
+
+- [x] content/books/applied-cryptography-failure-modes/book.yml
+- [x] 01-threat-models-entropy-and-timing-leaks/chapter.yml
+- [x] 01-threat-models-entropy-and-timing-leaks/01-kerckhoffs-and-attacker-models.md (s=1)
+- [x] 01-threat-models-entropy-and-timing-leaks/02-csprng-versus-general-purpose-prng.md (s=2)
+- [x] 01-threat-models-entropy-and-timing-leaks/03-entropy-and-brute-force-arithmetic.md (s=3)
+- [x] 01-threat-models-entropy-and-timing-leaks/04-timing-leaks-and-constant-time-comparison.md (s=4)
+- [x] 02-symmetric-encryption-and-mode-failures/chapter.yml
+- [x] 02-symmetric-encryption-and-mode-failures/01-block-ciphers-padding-and-ecb.md (s=5)
+- [x] 02-symmetric-encryption-and-mode-failures/02-cbc-ivs-and-padding-oracles.md (s=6)
+- [x] 02-symmetric-encryption-and-mode-failures/03-ctr-keystreams-and-nonce-reuse.md (s=7)
+- [x] 02-symmetric-encryption-and-mode-failures/04-malleability-and-encryption-without-integrity.md (s=8)
+- [x] 03-hashes-macs-and-birthday-bounds/chapter.yml
+- [x] 03-hashes-macs-and-birthday-bounds/01-preimage-second-preimage-and-collisions.md (s=9)
+- [x] 03-hashes-macs-and-birthday-bounds/02-birthday-bounds-and-random-nonces.md (s=10)
+- [x] 03-hashes-macs-and-birthday-bounds/03-length-extension-and-hmac.md (s=11)
+- [x] 03-hashes-macs-and-birthday-bounds/04-composing-encryption-and-macs.md (s=12)
+- [x] 03-hashes-macs-and-birthday-bounds/05-aead-nonce-reuse-and-misuse-resistance.md (s=13)
+- [x] 04-asymmetric-primitives-and-key-exchange/chapter.yml
+- [x] 04-asymmetric-primitives-and-key-exchange/01-hybrid-and-envelope-encryption.md (s=14)
+- [x] 04-asymmetric-primitives-and-key-exchange/02-diffie-hellman-authentication-and-forward-secrecy.md (s=15)
+- [x] 04-asymmetric-primitives-and-key-exchange/03-textbook-rsa-signatures-and-padding.md (s=16)
+- [x] 04-asymmetric-primitives-and-key-exchange/04-key-sizes-and-the-quantum-threat.md (s=17)
+- [x] 05-password-storage-and-key-derivation/chapter.yml
+- [x] 05-password-storage-and-key-derivation/01-why-fast-hashes-fail-for-passwords.md (s=18)
+- [x] 05-password-storage-and-key-derivation/02-salts-peppers-and-precomputation.md (s=19)
+- [x] 05-password-storage-and-key-derivation/03-work-factors-and-memory-hard-kdfs.md (s=20)
+- [x] 05-password-storage-and-key-derivation/04-hkdf-and-password-hash-migration.md (s=21)
+- [x] 06-web-security-invariants/chapter.yml
+- [x] 06-web-security-invariants/01-origins-and-the-same-origin-policy.md (s=22)
+- [x] 06-web-security-invariants/02-cors-what-it-enforces-and-what-it-does-not.md (s=23)
+- [x] 06-web-security-invariants/03-csrf-and-samesite-cookies.md (s=24)
+- [x] 06-web-security-invariants/04-xss-httponly-and-cookie-prefixes.md (s=25)
+- [x] 06-web-security-invariants/05-jwt-validation-pitfalls.md (s=26)
+- [x] 07-cross-chapter-review-and-vulnerability-triage/chapter.yml
+- [x] 07-cross-chapter-review-and-vulnerability-triage/01-triage-symmetric-designs.md (s=27)
+- [x] 07-cross-chapter-review-and-vulnerability-triage/02-triage-secrets-randomness-and-passwords.md (s=28)
+- [x] 07-cross-chapter-review-and-vulnerability-triage/03-triage-web-trust-boundaries.md (s=29)
+- [x] validate.py clean
+- [x] check_math.py clean
+- [x] run_snippets.py clean
+- [x] question audit
+- [x] README.md Library rows
+- [x] REPORT.md

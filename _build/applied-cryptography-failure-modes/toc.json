@@ -1,0 +1,45 @@
+{
+ "01-threat-models-entropy-and-timing-leaks": [
+  "01-kerckhoffs-and-attacker-models",
+  "02-csprng-versus-general-purpose-prng",
+  "03-entropy-and-brute-force-arithmetic",
+  "04-timing-leaks-and-constant-time-comparison"
+ ],
+ "02-symmetric-encryption-and-mode-failures": [
+  "01-block-ciphers-padding-and-ecb",
+  "02-cbc-ivs-and-padding-oracles",
+  "03-ctr-keystreams-and-nonce-reuse",
+  "04-malleability-and-encryption-without-integrity"
+ ],
+ "03-hashes-macs-and-birthday-bounds": [
+  "01-preimage-second-preimage-and-collisions",
+  "02-birthday-bounds-and-random-nonces",
+  "03-length-extension-and-hmac",
+  "04-composing-encryption-and-macs",
+  "05-aead-nonce-reuse-and-misuse-resistance"
+ ],
+ "04-asymmetric-primitives-and-key-exchange": [
+  "01-hybrid-and-envelope-encryption",
+  "02-diffie-hellman-authentication-and-forward-secrecy",
+  "03-textbook-rsa-signatures-and-padding",
+  "04-key-sizes-and-the-quantum-threat"
+ ],
+ "05-password-storage-and-key-derivation": [
+  "01-why-fast-hashes-fail-for-passwords",
+  "02-salts-peppers-and-precomputation",
+  "03-work-factors-and-memory-hard-kdfs",
+  "04-hkdf-and-password-hash-migration"
+ ],
+ "06-web-security-invariants": [
+  "01-origins-and-the-same-origin-policy",
+  "02-cors-what-it-enforces-and-what-it-does-not",
+  "03-csrf-and-samesite-cookies",
+  "04-xss-httponly-and-cookie-prefixes",
+  "05-jwt-validation-pitfalls"
+ ],
+ "07-cross-chapter-review-and-vulnerability-triage": [
+  "01-triage-symmetric-designs",
+  "02-triage-secrets-randomness-and-passwords",
+  "03-triage-web-trust-boundaries"
+ ]
+}

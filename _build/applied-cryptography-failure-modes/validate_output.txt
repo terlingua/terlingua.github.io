@@ -1,0 +1,3 @@
+stats: {'chapters': 7, 'sections': 29, 'questions': 173, 'type_single': 151, 'type_multiple': 22, 'longest_correct': 37, 'prose_words': 15016}
+correct-answer positions (book): {0: 53, 1: 53, 2: 50, 3: 48, 4: 11}
+0 error(s), 0 warning(s)

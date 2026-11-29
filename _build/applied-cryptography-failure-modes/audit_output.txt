@@ -1,0 +1,38 @@
+FLAG: 01/02-csprng-versus-general-pur which-apis-are-csprngs: no quoted rebuttal for: `Random.Shared.NextBytes(buffer)` in .NET
+FLAG: 01/02-csprng-versus-general-pur which-apis-are-csprngs: no quoted rebuttal for: `random.getrandbits(256)` in Python
+FLAG: 02/02-cbc-ivs-and-padding-oracl cbc-iv-bit-flip: no quoted rebuttal for: Nothing, because the IV is public and not used in decryption
+FLAG: 04/01-hybrid-and-envelope-encry chunked-rsa-file: no quoted rebuttal for: RSA cannot encrypt binary data, so the chunks must be base64-encoded first
+FLAG: 04/03-textbook-rsa-signatures-a textbook-signature-forgery: no quoted rebuttal for: Signatures reveal d after a few messages, so the key is recovered
+FLAG: 04/04-key-sizes-and-the-quantum p256-versus-rsa3072: no quoted rebuttal for: No; P-256 is stronger, at 256-bit security strength
+FLAG: 05/01-why-fast-hashes-fail-for- sha512-salt-password: no quoted rebuttal for: The salt should come after the password, as in `password + salt`
+FLAG: 05/01-why-fast-hashes-fail-for- rate-limit-versus-slow-hash: no quoted rebuttal for: Slow hashes stop credential-stuffing attempts from other sites
+FLAG: 05/04-hkdf-and-password-hash-mi hkdf-info-separation: no quoted rebuttal for: The hash function: SHA-256 for one key, SHA-512 for the other
+FLAG: 05/04-hkdf-and-password-hash-mi hkdf-info-separation: no quoted rebuttal for: The output length, 32 bytes for one key and 33 for the other
+FLAG: 06/01-origins-and-the-same-orig cookies-ignore-ports: no quoted rebuttal for: Isolation for `HttpOnly` cookies, sharing for the rest
+FLAG: 06/02-cors-what-it-enforces-and which-requests-preflight: no quoted rebuttal for: A `POST` with `Content-Type: application/x-www-form-urlencoded`
+FLAG: 06/03-csrf-and-samesite-cookies token-against-subdomain: no quoted rebuttal for: A double-submit cookie compared with a form field, without signing
+FLAG: 06/04-xss-httponly-and-cookie-p host-prefix-acceptance: no quoted rebuttal for: `Set-Cookie: __Host-sid=1; Secure; Path=/; Domain=app.example.com`
+FLAG: 06/04-xss-httponly-and-cookie-p host-prefix-acceptance: no quoted rebuttal for: `Set-Cookie: __Host-sid=1; Path=/`
+FLAG: 06/04-xss-httponly-and-cookie-p host-prefix-acceptance: no quoted rebuttal for: `Set-Cookie: __Host-sid=1; Secure; Path=/app`
+ABS: 01/01-kerckhoffs-and-attacker-m secret-cipher-review: correct option uses 'every': When the algorithm leaks, every customer is exposed at once and the algorithm cannot be rotated like a key
+ABS: 01/02-csprng-versus-general-pur seeded-random-tokens: correct option uses 'every': Its output is fixed by the seed, so guessing the seed reproduces every token
+ABS: 01/02-csprng-versus-general-pur mt19937-state-recovery: correct option uses 'every': Rebuild the internal state and predict every later output
+ABS: 01/03-entropy-and-brute-force-a pin-derived-aes-key: correct option uses 'all': The key has only about 20 bits of entropy, so an attacker tries all 10^6 PINs
+ABS: 02/03-ctr-keystreams-and-nonce- static-ctr-nonce: correct option uses 'Every': Every record reuses one keystream, so ciphertext pairs XOR to plaintext pairs
+ABS: 02/03-ctr-keystreams-and-nonce- safe-ctr-nonce-strategies: correct option uses 'never': A per-key message counter that is persisted durably and never rolls back
+ABS: 02/03-ctr-keystreams-and-nonce- safe-ctr-nonce-strategies: correct option uses 'every': XChaCha20 with a random 192-bit nonce for every message
+ABS: 03/01-preimage-second-preimage- hashed-phone-numbers: correct option uses 'every': About 10 seconds, by hashing every possible number
+ABS: 04/02-diffie-hellman-authentica forward-secrecy-after-theft: correct option uses 'None': None of the recorded sessions
+ABS: 04/02-diffie-hellman-authentica static-dh-costs: correct option uses 'every': The same raw shared secret for every session between the same pair
+ABS: 05/01-why-fast-hashes-fail-for- reversible-password-storage: correct option uses 'every': The key exposes every password, yet login never needs decryption
+ABS: 05/01-why-fast-hashes-fail-for- reversible-password-storage: correct option uses 'never': The key exposes every password, yet login never needs decryption
+ABS: 05/02-salts-peppers-and-precomp global-constant-salt: correct option uses 'every': Equal passwords share hashes; one guess tests every user
+ABS: 05/02-salts-peppers-and-precomp pepper-limits: correct option uses 'every': Losing it makes every stored password unverifiable
+ABS: 05/04-hkdf-and-password-hash-mi legacy-md5-migration: correct option uses 'every': Record the scheme and parameters with every stored hash
+ABS: 06/01-origins-and-the-same-orig cookies-ignore-ports: correct option uses 'None': None by port; cookies for example.com are shared by both
+ABS: 06/04-xss-httponly-and-cookie-p host-prefix-acceptance: correct option uses 'Secure': `Set-Cookie: __Host-sid=1; Secure; Path=/`
+ABS: 06/04-xss-httponly-and-cookie-p cookie-attribute-effects: correct option uses 'Secure': `Secure` cookies are sent only over HTTPS and cannot be set by `http://` pages
+ABS: 06/04-xss-httponly-and-cookie-p cookie-attribute-effects: correct option uses 'every': `Domain=example.com` sends the cookie to every subdomain of example.com
+ABS: 06/05-jwt-validation-pitfalls.m alg-none-acceptance: correct option uses 'none': Forge any claims with `"alg":"none"` and an empty signature
+ABS: 07/03-triage-web-trust-boundari origin-header-as-auth: correct option uses 'every': Any client can send any `Origin`; authenticate every request
+audited 173 questions; 16 rebuttal flags; 21 absolute words in correct options
