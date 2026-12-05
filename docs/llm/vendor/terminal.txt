@@ -1,25 +1,25 @@
-kushal@fedora:~/src/ts/learnsignal.github.io$ cd /home/kushal/src/dotnet/terlingua/; time du -sh .; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
-456M	.
+kushal@fedora:~/src/dotnet/terlingua$ cd /home/kushal/src/dotnet/terlingua/; time du -sh .; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
+458M	.
 
-real	0m0.078s
-user	0m0.005s
-sys	0m0.049s
-
-real	0m6.414s
-user	0m11.096s
-sys	0m0.698s
-Restore complete (0.2s)
-
-Build succeeded in 0.2s
-
-real	0m0.340s
-user	0m0.102s
+real	0m0.031s
+user	0m0.008s
 sys	0m0.023s
+
+real	0m6.220s
+user	0m13.597s
+sys	0m0.704s
+Restore complete (0.1s)
+
+Build succeeded in 0.1s
+
+real	0m0.274s
+user	0m0.101s
+sys	0m0.039s
 Content directory: content/blog
 Output directory:  src/ObserverMagazine.Web/wwwroot
 Authors directory: content/authors
 Books directory:   content/books
-Publish before:    2026-12-05 21:01:01 UTC
+Publish before:    2026-12-05 21:03:47 UTC
 Found 3 author profile(s)
   Loaded author: kushal (kushal)
   Loaded author: abraham-lincoln (Abraham Lincoln)
@@ -96,27 +96,27 @@ Processing book: working-effectively-with-legacy-code
   26 chapter(s), 122 subchapter(s), 799 question(s)
 Wrote book data: src/ObserverMagazine.Web/wwwroot/book-data (28 books)
 Content processing complete.
-Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
 Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
-tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (3s 505ms)
-tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (3s 734ms)
+Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
+tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (692ms)
+tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (868ms)
 
 Test run summary: Passed!
-  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (3s 505ms)
-  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (3s 734ms)
+  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (692ms)
+  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (868ms)
 
   total: 169
   failed: 0
   succeeded: 169
   skipped: 0
-  duration: 3s 923ms
+  duration: 1s 033ms
 
-real	0m9.543s
-user	0m3.816s
-sys	0m0.412s
+real	0m3.959s
+user	0m3.330s
+sys	0m0.427s
 Restore complete (0.1s)
 
-Build succeeded in 0.2s
+Build succeeded in 0.1s
 Project 'ObserverMagazine.Web' has the following package references
    [net11.0]: 
    Top-level Package                                     Requested    Resolved
@@ -129,26 +129,26 @@ Project 'ObserverMagazine.Integration.Tests' has the following package reference
    [net11.0]: 
    Top-level Package      Requested   Resolved
    > Markdig              1.6.0       1.6.0   
-   > xunit.v3             4.0.3       4.0.3   
-   > YamlDotNet           18.1.0      18.1.0  
+   > xunit.v3             4.0.4       4.0.4   
+   > YamlDotNet           18.1.1      18.1.1  
 
 Project 'ObserverMagazine.Web.Tests' has the following package references
    [net11.0]: 
    Top-level Package      Requested   Resolved
    > bunit                2.15.2      2.15.2  
-   > xunit.v3             4.0.3       4.0.3   
+   > xunit.v3             4.0.4       4.0.4   
 
 Project 'ObserverMagazine.ContentProcessor' has the following package references
    [net11.0]: 
    Top-level Package      Requested   Resolved
    > Markdig              1.6.0       1.6.0   
-   > YamlDotNet           18.1.0      18.1.0  
+   > YamlDotNet           18.1.1      18.1.1  
 
 (A) : Auto-referenced package.
 
-real	0m1.377s
-user	0m1.051s
-sys	0m0.281s
+real	0m1.386s
+user	0m1.165s
+sys	0m0.284s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -157,26 +157,13 @@ The following sources were used:
    https://api.nuget.org/v3/index.json
 
 The given project `ObserverMagazine.Web` has no updates given the current sources.
-Project `ObserverMagazine.Integration.Tests` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package      Requested   Resolved   Latest
-   > xunit.v3             4.0.3       4.0.3      4.0.4 
-   > YamlDotNet           18.1.0      18.1.0     18.1.1
+The given project `ObserverMagazine.Integration.Tests` has no updates given the current sources.
+The given project `ObserverMagazine.Web.Tests` has no updates given the current sources.
+The given project `ObserverMagazine.ContentProcessor` has no updates given the current sources.
 
-Project `ObserverMagazine.Web.Tests` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package      Requested   Resolved   Latest
-   > xunit.v3             4.0.3       4.0.3      4.0.4 
-
-Project `ObserverMagazine.ContentProcessor` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package      Requested   Resolved   Latest
-   > YamlDotNet           18.1.0      18.1.0     18.1.1
-
-
-real	0m2.736s
-user	0m1.610s
-sys	0m0.328s
+real	0m1.401s
+user	0m1.126s
+sys	0m0.262s
 Wrote /home/kushal/src/dotnet/terlingua/docs/llm/dump.txt: 2558849 bytes, ~639712 tokens
   text files: 338, book files summarized: 1644, path only: 3
   largest:
@@ -191,7 +178,7 @@ Wrote /home/kushal/src/dotnet/terlingua/docs/llm/dump.txt: 2558849 bytes, ~63971
        18743  _build/relational-sql-and-transactions/src/07-cross-chapter-review-and-debugging/03-schedule-anomaly-puzzles.md
        18020  _build/relational-sql-and-transactions/src/06-transaction-anomalies-and-isolation-levels/02-lost-update-read-skew-write-skew.md
 
-real	0m4.853s
-user	0m2.443s
+real	0m4.822s
+user	0m2.470s
 sys	0m2.890s
 kushal@fedora:~/src/dotnet/terlingua$ 
