@@ -1,4 +1,4 @@
-# terlingua.github.io export 2026-12-19T00:57:37Z
+# terlingua.github.io export 2026-12-19T00:59:33Z
 # Full text of source, config and docs. Blog posts: front matter only. Books: inventory only, format in README.md (Books). Data and binary files: path only.
 
 ## Books (slug | chapters | sections | title)
@@ -294,7 +294,7 @@ venv/
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.1" />
     <PackageVersion Include="Markdig" Version="1.6.0" />
     <PackageVersion Include="YamlDotNet" Version="18.1.1" />
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
