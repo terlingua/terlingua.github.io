@@ -1,4 +1,4 @@
-# terlingua.github.io export 2026-12-23T15:22:30Z
+# terlingua.github.io export 2026-12-23T15:24:21Z
 # Full text of source, config and docs. Blog posts: front matter only. Books: inventory only, format in README.md (Books). Data and binary files: path only.
 
 ## Books (slug | chapters | sections | title)
@@ -34231,7 +34231,7 @@ main "$@"
 ==> global.json <==
 {
   "sdk": {
-    "version": "11.0.100-rc.3.26522.148",
+    "version": "11.0.100",
     "allowPrerelease": true,
     "rollForward": "latestFeature"
   },
