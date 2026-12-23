@@ -4,7 +4,7 @@ set -euo pipefail
 readonly PROJECT="terlingua.github.io"
 readonly BOOK_ROOT="content/books"
 readonly BLOG_GLOB="content/blog/*.md"
-readonly SKIP_GLOBS=("docs/*")
+readonly SKIP_GLOBS=("docs/*" "_build/*")
 readonly DATA_GLOBS=("src/*/wwwroot/plaintext/*")
 FULL=0
 
