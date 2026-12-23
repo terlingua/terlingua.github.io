@@ -1,4 +1,4 @@
-# terlingua.github.io export 2026-12-23T15:24:21Z
+# terlingua.github.io export 2026-12-23T15:36:04Z
 # Full text of source, config and docs. Blog posts: front matter only. Books: inventory only, format in README.md (Books). Data and binary files: path only.
 
 ## Books (slug | chapters | sections | title)
@@ -104,7 +104,7 @@ jobs:
         if: steps.audio-cache.outputs.cache-hit != 'true'
         uses: actions/setup-python@v7
         with:
-          python-version: '3.13'
+          python-version: '3.14'
           cache: pip
           cache-dependency-path: tools/requirements-audio.txt
 
@@ -40298,7 +40298,7 @@ namespace ObserverMagazine.Web.Services;
 
 /// <summary>
 /// Generates deterministic sample product data for the showcase catalog.
-/// Uses a seeded Random so the same 20_000 products are generated every time.
+/// Uses a seeded Random so the same 1_000 products are generated every time.
 /// </summary>
 public static class ProductDataGenerator
 {
