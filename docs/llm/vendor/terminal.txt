@@ -1,25 +1,25 @@
-kushal@fedora:~/src/dotnet/MyDesktopApplication$ cd /home/kushal/src/dotnet/terlingua/; time du -sh .; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh;
-460M	.
+kushal@fedora:~/src/dotnet/terlingua$ cd /home/kushal/src/dotnet/terlingua/; time du -sh .; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh; time dotnet --info; time dnf info dotnet-sdk-11.0.x86_64; time dnf search dotnet-sdk;
+461M	.
 
-real	0m0.078s
-user	0m0.009s
-sys	0m0.047s
+real	0m0.046s
+user	0m0.006s
+sys	0m0.028s
 
-real	0m6.162s
-user	0m12.417s
-sys	0m0.834s
+real	0m6.331s
+user	0m12.377s
+sys	0m0.721s
 Restore complete (0.1s)
 
 Build succeeded in 0.2s
 
-real	0m0.276s
-user	0m0.102s
-sys	0m0.029s
+real	0m0.273s
+user	0m0.096s
+sys	0m0.037s
 Content directory: content/blog
 Output directory:  src/ObserverMagazine.Web/wwwroot
 Authors directory: content/authors
 Books directory:   content/books
-Publish before:    2026-12-23 15:18:28 UTC
+Publish before:    2026-12-23 15:22:18 UTC
 Found 3 author profile(s)
   Loaded author: kushal (kushal)
   Loaded author: abraham-lincoln (Abraham Lincoln)
@@ -96,27 +96,27 @@ Processing book: working-effectively-with-legacy-code
   26 chapter(s), 122 subchapter(s), 799 question(s)
 Wrote book data: src/ObserverMagazine.Web/wwwroot/book-data (28 books)
 Content processing complete.
-Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
 Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
-tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (746ms)
-tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (872ms)
+Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
+tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (712ms)
+tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (904ms)
 
 Test run summary: Passed!
-  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (746ms)
-  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (872ms)
+  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (904ms)
+  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (712ms)
 
   total: 169
   failed: 0
   succeeded: 169
   skipped: 0
-  duration: 1s 047ms
+  duration: 1s 076ms
 
-real	0m5.915s
-user	0m3.392s
-sys	0m0.431s
+real	0m4.323s
+user	0m3.284s
+sys	0m0.442s
 Restore complete (0.1s)
 
-Build succeeded in 0.2s
+Build succeeded in 0.1s
 Project 'ObserverMagazine.Web' has the following package references
    [net11.0]: 
    Top-level Package                                     Requested    Resolved
@@ -128,9 +128,9 @@ Project 'ObserverMagazine.Web' has the following package references
 Project 'ObserverMagazine.Integration.Tests' has the following package references
    [net11.0]: 
    Top-level Package      Requested   Resolved
-   > Markdig              1.6.0       1.6.0   
+   > Markdig              1.8.0       1.8.0   
    > xunit.v3             4.0.4       4.0.4   
-   > YamlDotNet           18.1.1      18.1.1  
+   > YamlDotNet           18.1.2      18.1.2  
 
 Project 'ObserverMagazine.Web.Tests' has the following package references
    [net11.0]: 
@@ -141,14 +141,14 @@ Project 'ObserverMagazine.Web.Tests' has the following package references
 Project 'ObserverMagazine.ContentProcessor' has the following package references
    [net11.0]: 
    Top-level Package      Requested   Resolved
-   > Markdig              1.6.0       1.6.0   
-   > YamlDotNet           18.1.1      18.1.1  
+   > Markdig              1.8.0       1.8.0   
+   > YamlDotNet           18.1.2      18.1.2  
 
 (A) : Auto-referenced package.
 
-real	0m1.408s
-user	0m1.100s
-sys	0m0.265s
+real	0m1.346s
+user	0m1.070s
+sys	0m0.285s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -157,23 +157,13 @@ The following sources were used:
    https://api.nuget.org/v3/index.json
 
 The given project `ObserverMagazine.Web` has no updates given the current sources.
-Project `ObserverMagazine.Integration.Tests` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package      Requested   Resolved   Latest
-   > Markdig              1.6.0       1.6.0      1.8.0 
-   > YamlDotNet           18.1.1      18.1.1     18.1.2
-
+The given project `ObserverMagazine.Integration.Tests` has no updates given the current sources.
 The given project `ObserverMagazine.Web.Tests` has no updates given the current sources.
-Project `ObserverMagazine.ContentProcessor` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package      Requested   Resolved   Latest
-   > Markdig              1.6.0       1.6.0      1.8.0 
-   > YamlDotNet           18.1.1      18.1.1     18.1.2
+The given project `ObserverMagazine.ContentProcessor` has no updates given the current sources.
 
-
-real	0m2.707s
-user	0m1.779s
-sys	0m0.336s
+real	0m1.625s
+user	0m1.283s
+sys	0m0.310s
 Wrote /home/kushal/src/dotnet/terlingua/docs/llm/dump.txt: 2558849 bytes, ~639712 tokens
   text files: 338, book files summarized: 1644, path only: 3
   largest:
@@ -188,7 +178,109 @@ Wrote /home/kushal/src/dotnet/terlingua/docs/llm/dump.txt: 2558849 bytes, ~63971
        18743  _build/relational-sql-and-transactions/src/07-cross-chapter-review-and-debugging/03-schedule-anomaly-puzzles.md
        18020  _build/relational-sql-and-transactions/src/06-transaction-anomalies-and-isolation-levels/02-lost-update-read-skew-write-skew.md
 
-real	0m4.711s
-user	0m2.568s
-sys	0m2.618s
+real	0m4.604s
+user	0m2.510s
+sys	0m2.598s
+.NET SDK:
+ Version:           11.0.100
+ Commit:            297acf930f
+ Workload version:  11.0.101.2
+ MSBuild version:   18.12.2-1.26529.118+297acf930
+
+Runtime Environment:
+ OS Name:     fedora
+ OS Version:  45
+ OS Platform: Linux
+ RID:         fedora.45-x64
+ Base Path:   /usr/lib64/dotnet/sdk/11.0.100
+
+.NET workloads installed:
+ [android]
+   Installation Source: SDK 11.0.100
+   Manifest Version:    37.2.65/11.0.100
+   Manifest Path:       /home/kushal/.dotnet/sdk-manifests/11.0.100/microsoft.net.sdk.android/37.2.65/WorkloadManifest.json
+   Install Type:        FileBased
+
+Configured to use workload sets when installing new manifests.
+
+Host:
+  Version:      11.0.0
+  Architecture: x64
+  Commit:       297acf930f
+
+.NET SDKs installed:
+  10.0.116 [/usr/lib64/dotnet/sdk]
+  11.0.100 [/usr/lib64/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 10.0.16 [/usr/lib64/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 11.0.0 [/usr/lib64/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 10.0.16 [/usr/lib64/dotnet/shared/Microsoft.NETCore.App]
+  Microsoft.NETCore.App 11.0.0 [/usr/lib64/dotnet/shared/Microsoft.NETCore.App]
+
+Other architectures found:
+  None
+
+Environment variables:
+  Not set
+
+global.json file:
+  /home/kushal/src/dotnet/terlingua/global.json
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download
+
+real	0m0.029s
+user	0m0.012s
+sys	0m0.008s
+Updating and loading repositories:
+Last metadata expiration check: 0:26:17 ago on 2026-12-23 14:56:15.
+Repositories loaded.
+Installed packages
+Name            : dotnet-sdk-11.0
+Epoch           : 0
+Version         : 11.0.100
+Release         : 1.fc45
+Architecture    : x86_64
+Installed size  : 262.6 MiB
+Source          : dotnet11.0-11.0.100-1.fc45.src.rpm
+From repository : updates
+Summary         : .NET 11.0 Software Development Kit
+URL             : https://github.com/dotnet/
+License         : 0BSD AND Apache-2.0 AND (Apache-2.0 WITH LLVM-exception) AND APSL-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND BSL-1.0 AND bzip2-1.0.6 AND CC0-1.0 AND CC-BY-3.0 AND CC-BY-4.0 AND C
+                : C-PDDC AND CNRI-Python AND EPL-1.0 AND GPL-2.0-only AND (GPL-2.0-only WITH GCC-exception-2.0) AND GPL-2.0-or-later AND GPL-3.0-only AND ICU AND ISC AND LGPL-2.1-only AND LGPL-2.1-or-later AND Li
+                : censeRef-Fedora-Public-Domain AND LicenseRef-ISO-8879 AND MIT AND MIT-Wu AND MS-PL AND MS-RL AND NCSA AND OFL-1.1 AND OpenSSL AND Unicode-DFS-2015 AND Unicode-DFS-2016 AND W3C-19980720 AND X11 A
+                : ND Zlib
+Description     : The .NET SDK is a collection of command line applications to
+                : create, build, publish and run .NET applications.
+                : 
+                : .NET is a fast, lightweight and modular platform for creating
+                : cross platform applications that work on Linux, Mac and Windows.
+                : 
+                : It particularly focuses on creating console applications, web
+                : applications and micro-services.
+Vendor          : Fedora Project
+
+real	0m0.745s
+user	0m0.494s
+sys	0m0.220s
+Updating and loading repositories:
+Last metadata expiration check: 0:26:18 ago on 2026-12-23 14:56:15.
+Repositories loaded.
+Matched fields: name
+ dotnet-sdk-10.0.x86_64	.NET 10.0 Software Development Kit
+ dotnet-sdk-10.0-source-built-artifacts.x86_64	Internal package for building .NET 10.0 Software Development Kit
+ dotnet-sdk-11.0.x86_64	.NET 11.0 Software Development Kit
+ dotnet-sdk-11.0-source-built-artifacts.x86_64	Internal package for building .NET 11.0 Software Development Kit
+ dotnet-sdk-aot-10.0.x86_64	Ahead-of-Time (AOT) support for the .NET 10.0 Software Development Kit
+ dotnet-sdk-aot-11.0.x86_64	Ahead-of-Time (AOT) support for the .NET 11.0 Software Development Kit
+ dotnet-sdk-dbg-10.0.x86_64	Managed debug symbols for the .NET 10.0 Software Development Kit
+ dotnet-sdk-dbg-11.0.x86_64	Managed debug symbols for the .NET 11.0 Software Development Kit
+
+real	0m0.598s
+user	0m0.482s
+sys	0m0.174s
 kushal@fedora:~/src/dotnet/terlingua$ 
