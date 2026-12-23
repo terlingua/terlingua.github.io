@@ -4,7 +4,7 @@ namespace ObserverMagazine.Web.Services;
 
 /// <summary>
 /// Generates deterministic sample product data for the showcase catalog.
-/// Uses a seeded Random so the same 20_000 products are generated every time.
+/// Uses a seeded Random so the same 1_000 products are generated every time.
 /// </summary>
 public static class ProductDataGenerator
 {
