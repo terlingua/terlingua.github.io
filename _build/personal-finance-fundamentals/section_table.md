@@ -1,0 +1,34 @@
+| s | File | Questions | Multiple | Dated | Correct strictly longest (single) |
+|---|---|---|---|---|---|
+| 1 | 01/01-net-worth-versus-cash-flow.md | 6 | 1 | 0 | 0 of 5 |
+| 2 | 01/02-savings-rate-versus-investment-return.md | 6 | 1 | 0 | 1 of 5 |
+| 3 | 01/03-fixed-costs-opportunity-cost-and-sunk-cost.md | 6 | 1 | 0 | 1 of 5 |
+| 4 | 01/04-liquidity-and-emergency-runway.md | 6 | 1 | 1 | 2 of 5 |
+| 5 | 01/05-budgeting-systems-and-lifestyle-creep.md | 6 | 1 | 0 | 1 of 5 |
+| 6 | 02/01-simple-versus-compound-interest.md | 6 | 1 | 0 | 1 of 5 |
+| 7 | 02/02-apr-apy-and-compounding-frequency.md | 6 | 1 | 0 | 2 of 5 |
+| 8 | 02/03-future-value-present-value-and-annuities.md | 6 | 1 | 0 | 1 of 5 |
+| 9 | 02/04-doubling-time-and-starting-early.md | 6 | 1 | 0 | 1 of 5 |
+| 10 | 02/05-nominal-versus-real-returns.md | 7 | 1 | 1 | 0 of 6 |
+| 11 | 03/01-amortization-and-extra-principal.md | 6 | 1 | 0 | 1 of 5 |
+| 12 | 03/02-revolving-credit-and-minimum-payments.md | 6 | 1 | 0 | 1 of 5 |
+| 13 | 03/03-avalanche-versus-snowball.md | 6 | 1 | 0 | 2 of 5 |
+| 14 | 03/04-secured-debt-refinancing-and-prepaying.md | 6 | 1 | 0 | 1 of 5 |
+| 15 | 04/01-asset-classes-by-cash-flow.md | 6 | 1 | 0 | 2 of 5 |
+| 16 | 04/02-arithmetic-versus-geometric-returns.md | 6 | 1 | 0 | 1 of 5 |
+| 17 | 04/03-diversification-and-compensated-risk.md | 6 | 1 | 0 | 2 of 5 |
+| 18 | 04/04-active-management-arithmetic-and-index-funds.md | 6 | 1 | 1 | 2 of 5 |
+| 19 | 04/05-fee-drag-rebalancing-and-lump-sums.md | 6 | 1 | 0 | 1 of 5 |
+| 20 | 05/01-traditional-versus-roth.md | 6 | 1 | 0 | 2 of 5 |
+| 21 | 05/02-employer-match-vesting-and-limits.md | 6 | 1 | 1 | 0 of 5 |
+| 22 | 05/03-hsa-and-529-accounts.md | 6 | 1 | 1 | 2 of 5 |
+| 23 | 05/04-taxable-accounts-and-asset-location.md | 6 | 1 | 0 | 1 of 5 |
+| 24 | 06/01-expected-value-deductibles-and-tail-risk.md | 6 | 1 | 0 | 2 of 5 |
+| 25 | 06/02-core-coverage-term-versus-whole-life-and-estate-basics.md | 6 | 1 | 0 | 2 of 5 |
+| 26 | 06/03-renting-versus-buying.md | 6 | 1 | 0 | 2 of 5 |
+| 27 | 06/04-behavioral-biases-and-fraud-red-flags.md | 6 | 1 | 1 | 1 of 5 |
+| 28 | 06/05-human-capital-and-equity-compensation.md | 6 | 1 | 1 | 2 of 5 |
+| 29 | 07/01-sequence-of-returns-risk.md | 6 | 1 | 0 | 1 of 5 |
+| 30 | 07/02-safe-withdrawal-rates.md | 6 | 1 | 0 | 1 of 5 |
+| 31 | 07/03-cross-chapter-diagnostic-cases.md | 7 | 1 | 0 | 2 of 6 |
+| 32 | 07/04-life-stage-capstones.md | 7 | 1 | 1 | 2 of 6 |

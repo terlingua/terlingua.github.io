@@ -1,0 +1,7 @@
+Processing book: personal-finance-fundamentals
+  7 chapter(s), 32 subchapter(s), 195 question(s)
+warnings: 0
+errors: 0
+Wrote book data: book-data (29 books)
+Content processing complete.
+compiled HTML: 32 sections, 195 questions, 41 tables, 0 problem(s)

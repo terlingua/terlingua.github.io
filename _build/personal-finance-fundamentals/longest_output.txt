@@ -1,0 +1,76 @@
+01/01-net-worth-versus-cash-flow: 0/5
+01/02-savings-rate-versus-investment-return: 1/5
+   chasing-return-on-a-small-balance: 66 > 49
+01/03-fixed-costs-opportunity-cost-and-sunk-cost: 1/5
+   repair-or-sell: 65 > 59
+01/04-liquidity-and-emergency-runway: 2/5
+   what-makes-an-asset-liquid: 74 > 61
+   money-market-fund-vs-deposit: 78 > 69
+01/05-budgeting-systems-and-lifestyle-creep: 1/5
+   gross-versus-take-home-rule: 60 > 59
+02/01-simple-versus-compound-interest: 1/5
+   interest-on-interest: 58 > 52
+02/02-apr-apy-and-compounding-frequency: 2/5
+   continuous-limit: 66 > 63
+   one-point-five-a-month-pitch: 61 > 53
+02/03-future-value-present-value-and-annuities: 1/5
+   start-of-period-deposits: 58 > 54
+02/04-doubling-time-and-starting-early: 1/5
+   doubles-every-three-years-pitch: 60 > 49
+02/05-nominal-versus-real-returns: 0/6
+03/01-amortization-and-extra-principal: 1/5
+   biweekly-program-pitch: 75 > 62
+03/02-revolving-credit-and-minimum-payments: 1/5
+   carry-a-balance-myth: 85 > 52
+03/03-avalanche-versus-snowball: 2/5
+   consolidation-pitch: 72 > 48
+   when-orders-coincide: 54 > 46
+03/04-secured-debt-refinancing-and-prepaying: 1/5
+   reset-the-clock: 73 > 55
+04/01-asset-classes-by-cash-flow: 2/5
+   dividend-is-not-free: 62 > 52
+   price-gain-is-not-yield: 70 > 49
+04/02-arithmetic-versus-geometric-returns: 1/5
+   average-return-advertisement: 45 > 42
+04/03-diversification-and-compensated-risk: 2/5
+   five-tech-funds: 63 > 59
+   employer-stock: 58 > 57
+04/04-active-management-arithmetic-and-index-funds: 2/5
+   identity-not-efficiency: 95 > 57
+   reading-spiva: 76 > 58
+04/05-fee-drag-rebalancing-and-lump-sums: 1/5
+   lump-sum-versus-dca: 88 > 82
+05/01-traditional-versus-roth: 2/5
+   tax-free-growth-fallacy: 75 > 71
+   maxed-out-contribution: 76 > 49
+05/02-employer-match-vesting-and-limits: 0/5
+05/03-hsa-and-529-accounts: 2/5
+   hsa-is-not-fsa: 71 > 45
+   three-tax-advantages: 24 > 17
+05/04-taxable-accounts-and-asset-location: 1/5
+   municipal-bonds-in-a-roth: 73 > 63
+06/01-expected-value-deductibles-and-tail-risk: 2/5
+   why-insure: 88 > 74
+   extended-warranty: 73 > 58
+06/02-core-coverage-term-versus-whole-life-and-estate-basics: 2/5
+   disability-and-human-capital: 55 > 54
+   wasted-premium-pitch: 61 > 59
+06/03-renting-versus-buying: 2/5
+   principal-is-not-a-cost: 80 > 53
+   throwing-money-away: 73 > 49
+06/04-behavioral-biases-and-fraud-red-flags: 1/5
+   refund-is-a-loan: 83 > 44
+06/05-human-capital-and-equity-compensation: 2/5
+   vest-equals-cash-bonus: 52 > 39
+   double-taxed-basis: 67 > 59
+07/01-sequence-of-returns-risk: 1/5
+   average-covers-it-fallacy: 51 > 47
+07/02-safe-withdrawal-rates: 1/5
+   ninety-five-percent-misread: 66 > 63
+07/03-cross-chapter-diagnostic-cases: 2/6
+   next-dollar-order: 39 > 24
+   condo-for-two-years: 55 > 47
+07/04-life-stage-capstones: 2/6
+   rsu-stack: 88 > 60
+   college-or-retirement: 69 > 63
+book: 43/163 = 26%

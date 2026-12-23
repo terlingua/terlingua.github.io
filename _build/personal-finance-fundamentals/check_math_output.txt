@@ -1,0 +1,1 @@
+checks: 1173 run, 0 failed; 1064 distinct literals verified, 473 given (inputs and sourced facts), 0 uncovered; 32 source files

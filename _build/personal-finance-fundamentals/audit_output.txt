@@ -1,0 +1,71 @@
+ABS: - 01/02-savings-rate-versus-investment-return chasing-return-on-a-small-balance [impossible]: A 20% return is impossible in any single year
+ABS: - 01/02-savings-rate-versus-investment-return chasing-return-on-a-small-balance [guaranteed]: The 8% return would be guaranteed
+ABS: - 01/02-savings-rate-versus-investment-return consistent-denominators [only]: Ana saves more only because she earns more
+ABS: - 01/03-fixed-costs-opportunity-cost-and-sunk-cost repair-or-sell [only]: Sell it only for at least $5,700
+ABS: - 01/04-liquidity-and-emergency-runway what-makes-an-asset-liquid [only]: Home-equity lines may be used only for home improvements
+ABS: - 01/04-liquidity-and-emergency-runway money-market-fund-vs-deposit [never]: Money market funds are high-risk funds that should never hold savings
+ABS: - 01/04-liquidity-and-emergency-runway money-market-fund-vs-deposit [only]: The FDIC insures such funds, but only for the first year
+ABS: - 01/04-liquidity-and-emergency-runway what-lengthens-the-runway [guarantees]: The employment contract guarantees six months of severance pay
+ABS: + 01/05-budgeting-systems-and-lifestyle-creep zero-based-meaning [Every]: Every dollar of income gets a job, and saving is one of the jobs
+ABS: - 01/05-budgeting-systems-and-lifestyle-creep zero-based-meaning [All]: All income should be spent on needs and wants
+ABS: - 01/05-budgeting-systems-and-lifestyle-creep zero-based-meaning [only, every]: It works only if income is the same every month
+ABS: - 02/01-simple-versus-compound-interest what-widens-the-gap [every]: Paying out the interest every year
+ABS: - 02/02-apr-apy-and-compounding-frequency one-point-five-a-month-pitch [always]: Nothing, because rates are always added across months
+ABS: - 02/02-apr-apy-and-compounding-frequency apr-apy-true-statements [always]: The APR on a US mortgage always equals its note rate
+ABS: + 02/03-future-value-present-value-and-annuities installments-versus-lump-sum [only]: The installments are worth only about $46,330 today
+ABS: - 02/03-future-value-present-value-and-annuities installments-versus-lump-sum [always]: Installments are always worth less than half of their total
+ABS: - 02/05-nominal-versus-real-returns inflation-protection-mechanics [cannot]: The market price of a TIPS cannot fall before maturity
+ABS: - 03/01-amortization-and-extra-principal biweekly-program-pitch [all]: Biweekly payments save nothing at all
+ABS: - 03/02-revolving-credit-and-minimum-payments carry-a-balance-myth [never]: Card activity is never reported to credit bureaus
+ABS: - 03/02-revolving-credit-and-minimum-payments carry-a-balance-myth [Only]: Only the balance carried on store cards counts
+ABS: - 03/02-revolving-credit-and-minimum-payments carry-a-balance-myth [only]: The advice works, but only for balances above $1,000
+ABS: - 03/02-revolving-credit-and-minimum-payments payment-below-interest [only]: $8,160, because the payment covers only fees
+ABS: - 03/03-avalanche-versus-snowball avalanche-target [all]: Equally to all three, to be fair to each lender
+ABS: - 03/03-avalanche-versus-snowball consolidation-pitch [always]: Consolidation always damages a credit score
+ABS: + 03/03-avalanche-versus-snowball when-orders-coincide [always]: When a smaller balance always comes with a higher rate
+ABS: - 03/03-avalanche-versus-snowball when-orders-coincide [all]: When all balances are equal
+ABS: - 03/03-avalanche-versus-snowball when-orders-coincide [all]: When all rates are equal
+ABS: - 03/03-avalanche-versus-snowball when-orders-coincide [only]: When the household makes only minimum payments
+ABS: + 03/03-avalanche-versus-snowball honest-comparison [never]: Avalanche never costs more total interest than snowball
+ABS: - 03/04-secured-debt-refinancing-and-prepaying reset-the-clock [always]: Refinancing to a lower rate always increases total cost
+ABS: - 03/04-secured-debt-refinancing-and-prepaying mortgage-for-the-deduction [never]: Mortgage interest is never deductible in the US
+ABS: - 04/01-asset-classes-by-cash-flow price-gain-is-not-yield [always]: Bonds always return more than coins over one year
+ABS: - 04/01-asset-classes-by-cash-flow price-gain-is-not-yield [impossible]: A 60% gain in one year is impossible
+ABS: + 04/02-arithmetic-versus-geometric-returns volatility-drag [never]: The geometric average is never above the arithmetic average
+ABS: - 04/03-diversification-and-compensated-risk five-tech-funds [cannot]: Funds from different companies cannot hold the same stocks
+ABS: - 04/03-diversification-and-compensated-risk employer-stock [always]: Good companies always have lower returns than bad ones
+ABS: - 04/03-diversification-and-compensated-risk employer-stock [cannot]: Concentrated positions cannot produce high returns
+ABS: - 04/03-diversification-and-compensated-risk what-diversification-does [guarantees]: It guarantees a gain over any ten-year period
+ABS: - 04/04-active-management-arithmetic-and-index-funds identity-not-efficiency [only]: The result applies only after the index has fallen
+ABS: - 04/05-fee-drag-rebalancing-and-lump-sums purpose-of-rebalancing [guarantees]: It guarantees a higher return than leaving the portfolio alone
+ABS: - 04/05-fee-drag-rebalancing-and-lump-sums purpose-of-rebalancing [only]: It works only if done at least weekly
+ABS: - 04/05-fee-drag-rebalancing-and-lump-sums lump-sum-versus-dca [always]: Investing at once always turns out better
+ABS: - 05/01-traditional-versus-roth falling-rate [never]: Roth, because its growth is never taxed
+ABS: - 05/01-traditional-versus-roth tax-free-growth-fallacy [only]: Roth withdrawals are taxed as well, only at a lower rate
+ABS: - 05/02-employer-match-vesting-and-limits front-loading-without-true-up [always]: Nothing, because the match is always computed on yearly pay
+ABS: + 05/02-employer-match-vesting-and-limits match-true-statements [always]: Your own salary deferrals are always 100% vested
+ABS: - 05/02-employer-match-vesting-and-limits match-true-statements [never]: Matching money in a pre-tax account is never taxed
+ABS: - 05/02-employer-match-vesting-and-limits two-employers-one-limit [only]: $0, because only one 401(k) is allowed per year
+ABS: - 05/03-hsa-and-529-accounts hsa-is-not-fsa [only]: HSA money must be spent only by those over 65
+ABS: - 05/03-hsa-and-529-accounts hsa-rules [only]: The money may only sit in cash
+ABS: - 05/04-taxable-accounts-and-asset-location municipal-bonds-in-a-roth [never]: Municipal bonds never default
+ABS: - 06/01-expected-value-deductibles-and-tail-risk extended-warranty [never]: That a repair never costs as much as the laptop
+ABS: - 06/02-core-coverage-term-versus-whole-life-and-estate-basics wasted-premium-pitch [all]: Term insurance does pay back all premiums at the end
+ABS: - 06/02-core-coverage-term-versus-whole-life-and-estate-basics wasted-premium-pitch [only]: Whole life pays only if death occurs within 30 years
+ABS: - 06/03-renting-versus-buying throwing-money-away [every]: Rent is cheaper than owning in every city
+ABS: - 06/03-renting-versus-buying throwing-money-away [all]: Rent is wasted, but so is all spending on housing
+ABS: + 06/04-behavioral-biases-and-fraud-red-flags two-percent-a-week [guarantee]: About 180%, which no honest source can guarantee
+ABS: + 06/04-behavioral-biases-and-fraud-red-flags red-flags [no risk]: High returns with little or no risk
+ABS: - 06/05-human-capital-and-equity-compensation vest-equals-cash-bonus [guaranteed]: She is keeping a guaranteed bonus
+ABS: - 06/05-human-capital-and-equity-compensation double-taxed-basis [only]: She should report no gain, because RSUs are taxed only once
+ABS: - 07/01-sequence-of-returns-risk contributions-bad-first [never]: Neither, because order never matters
+ABS: - 07/01-sequence-of-returns-risk average-covers-it-fallacy [Only]: Only fees, because the other effects cancel out
+ABS: - 07/01-sequence-of-returns-risk average-covers-it-fallacy [Only]: Only the tax on withdrawals
+ABS: - 07/01-sequence-of-returns-risk average-covers-it-fallacy [None]: None, if the 7% average is accurate
+ABS: - 07/01-sequence-of-returns-risk why-order-matters [always]: Because later returns are always larger than early ones
+ABS: - 07/02-safe-withdrawal-rates ninety-five-percent-misread [only]: The study tested only portfolios without stocks
+ABS: + 07/04-life-stage-capstones college-or-retirement [cannot]: College can be financed in several ways, and retirement mostly cannot
+ABS: - 07/04-life-stage-capstones college-or-retirement [guarantee]: Retirement accounts guarantee a higher return than 529 plans
+ABS: - 07/04-life-stage-capstones claiming-breakeven [Never, always]: Never, because the early claimer always stays ahead
+ABS: - 07/04-life-stage-capstones near-retiree-levers [guarantees]: Buying a private note that guarantees 10%
+audited 195 questions; 0 flag(s); 70 options with absolute words
