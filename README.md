@@ -119,6 +119,18 @@ Markdown body…
 | Microsoft Azure for .NET Developers | `microsoft-azure` | Identity, compute, data, messaging, networking, Bicep, governance |
 | Amazon Web Services for Builders | `amazon-web-services` | IAM, compute, storage, databases, integration, VPC, IaC, cost |
 | Blazor WebAssembly Basics | `blazor-basics` | A short introduction |
+| American History in Bites: From First Peoples to 250 Years | `us-history` | Bite-sized US history: first peoples, colonies, slavery, revolution, expansion, Civil War and Reconstruction, industry and reform, world wars, Cold War and civil rights, 1980 to the 250th anniversary, plus a twelve-date timeline and cause-and-effect review |
+| American Geography in Bites: Mountains, Rivers and Regions | `us-geography` | Mental map of landforms, rivers and lakes, western water, climate and hazards, farms, energy and public land, regions, cities and border oddities, national parks and wildlife |
+| American Civics in Bites: How the Constitution Works | `us-civics` | Constitution, Congress, presidency, courts, rights, federalism, local government, voting and citizenship, with rulings through June 2026 and practice for the 2025 naturalization test |
+| American Politics in Bites: How Power Is Won and Used | `us-politics` | Parties and realignment, Electoral College, primaries, 2026 midterms, redistricting, money, media and lobbying, budget, shutdowns and the Fed, and contested issues with the best case for each side |
+| The Presidents in Bites: Washington to Today | `us-presidents` | All 45 people and 47 presidencies in short sections: achievements, failures, legends corrected, and records |
+| The American Economy in Bites: Money, Work and Trade | `us-economy` | GDP, inflation and jobs, mixed economy, the dollar and the Fed, labor history, inequality, taxes, Social Security and Medicare, trade and tariffs, recessions, and decoding headlines |
+| American Culture in Bites: Symbols, Food, Music, Sports and Inventions | `us-culture` | Flag, anthem and holidays, regional food, the roots of American music, sports and barrier breakers, inventions and science, books, film and art, languages, faiths and ideals |
+| Fifty States in Bites: The Northeast | `us-states-northeast` | Nine states, each with a story section and a place section, fast facts and a mixed review |
+| Fifty States in Bites: The South | `us-states-south` | Sixteen states from Delaware to Texas, same format |
+| Fifty States in Bites: The Midwest | `us-states-midwest` | Twelve states from Ohio to North Dakota, same format |
+| Fifty States in Bites: The West | `us-states-west` | Thirteen states from Montana to Hawaii, same format |
+| Beyond the Fifty: The Capital, the Territories and Tribal Nations | `us-beyond-the-fifty` | Washington, D.C., Puerto Rico, Guam, the Northern Marianas, American Samoa, the U.S. Virgin Islands, how territories work, and 575 tribal nations |
 
 Content guidelines for new sections:
 
@@ -128,6 +140,7 @@ Content guidelines for new sections:
   with an `explanation` on every question
 - Vary the position of the correct option; the UI does not shuffle options
 - Companions to published books follow the original chapter and section order, quote only short passages, and put each quotation inside “ ” in the `explanation` so it can be checked against the source
+- The `us-*` books are bite-sized: two or three objectives, a short version of the idea, a one-line cheat code and four or five questions whose explanations add something new. Contested topics give each side's best case, and dated facts name their date
 - Non-software books may grade claims by certainty; `nutrition-science` uses Established, Strong, Uncertain and Not supported, and cites sources at the end of each section
 - Quote option text that YAML would read as a boolean, number or null (`"Yes"`, `"50"`), and avoid `yes`, `no`, `null`, `true` and `false` as ids
 - Quote YAML values that contain `: `, ` #` or start with a backtick or `@`
