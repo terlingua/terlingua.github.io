@@ -1,25 +1,25 @@
-kushal@fedora:~/src/dotnet/simpler-grants-gov-client$ cd /home/kushal/src/dotnet/terlingua/; time du -sh .; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh; time dotnet --info; time dnf info dotnet-sdk-11.0.x86_64; time dnf search dotnet-sdk;
-466M	.
+kushal@fedora:~/src/kotlin/myweather$ cd /home/kushal/src/dotnet/terlingua/; time du -sh .; time dotnet format; time dotnet restore; dotnet run --project tools/ObserverMagazine.ContentProcessor -- --content-dir content/blog --output-dir src/ObserverMagazine.Web/wwwroot; time dotnet test; time dotnet list package; time dotnet list package --outdated; time bash export.sh; time dotnet --info; time dnf info dotnet-sdk-11.0.x86_64; time dnf search dotnet-sdk;
+467M	.
 
-real	0m0.093s
-user	0m0.009s
-sys	0m0.051s
+real	0m0.062s
+user	0m0.007s
+sys	0m0.046s
 
-real	0m6.930s
-user	0m11.839s
-sys	0m0.759s
+real	0m7.851s
+user	0m13.119s
+sys	0m0.898s
 Restore complete (0.2s)
 
-Build succeeded in 0.2s
+Build succeeded in 0.3s
 
-real	0m0.358s
-user	0m0.102s
-sys	0m0.028s
+real	0m0.387s
+user	0m0.107s
+sys	0m0.036s
 Content directory: content/blog
 Output directory:  src/ObserverMagazine.Web/wwwroot
 Authors directory: content/authors
 Books directory:   content/books
-Publish before:    2026-12-25 00:50:12 UTC
+Publish before:    2026-12-25 21:05:11 UTC
 Found 3 author profile(s)
   Loaded author: kushal (kushal)
   Loaded author: abraham-lincoln (Abraham Lincoln)
@@ -98,24 +98,24 @@ Processing book: working-effectively-with-legacy-code
   26 chapter(s), 122 subchapter(s), 799 question(s)
 Wrote book data: src/ObserverMagazine.Web/wwwroot/book-data (29 books)
 Content processing complete.
-Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
 Running tests from tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64)
-tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (790ms)
-tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (933ms)
+Running tests from tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64)
+tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (816ms)
+tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (1s 024ms)
 
 Test run summary: Passed!
-  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (933ms)
-  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (790ms)
+  tests/ObserverMagazine.Integration.Tests/bin/Debug/net11.0/ObserverMagazine.Integration.Tests.dll (net11.0|x64) passed [✓55/x0/↓0] (816ms)
+  tests/ObserverMagazine.Web.Tests/bin/Debug/net11.0/ObserverMagazine.Web.Tests.dll (net11.0|x64) passed [✓114/x0/↓0] (1s 024ms)
 
   total: 169
   failed: 0
   succeeded: 169
   skipped: 0
-  duration: 1s 110ms
+  duration: 1s 239ms
 
-real	0m6.796s
-user	0m3.666s
-sys	0m0.440s
+real	0m7.808s
+user	0m4.135s
+sys	0m0.570s
 Restore complete (0.1s)
 
 Build succeeded in 0.2s
@@ -148,9 +148,9 @@ Project 'ObserverMagazine.ContentProcessor' has the following package references
 
 (A) : Auto-referenced package.
 
-real	0m1.404s
-user	0m1.104s
-sys	0m0.269s
+real	0m1.623s
+user	0m1.243s
+sys	0m0.342s
 Restore complete (0.1s)
 
 Build succeeded in 0.1s
@@ -163,9 +163,9 @@ The given project `ObserverMagazine.Integration.Tests` has no updates given the 
 The given project `ObserverMagazine.Web.Tests` has no updates given the current sources.
 The given project `ObserverMagazine.ContentProcessor` has no updates given the current sources.
 
-real	0m3.580s
-user	0m1.729s
-sys	0m0.334s
+real	0m3.057s
+user	0m2.181s
+sys	0m0.388s
 Wrote /home/kushal/src/dotnet/terlingua/docs/llm/dump.txt: 439444 bytes, ~109861 tokens
   text files: 136, book files summarized: 1684, path only: 3
   largest:
@@ -180,9 +180,9 @@ Wrote /home/kushal/src/dotnet/terlingua/docs/llm/dump.txt: 439444 bytes, ~109861
        12095  tests/ObserverMagazine.Integration.Tests/ContentProcessorTests.cs
        10463  tools/ObserverMagazine.ContentProcessor/Books/BookCompiler.cs
 
-real	0m3.905s
-user	0m2.117s
-sys	0m2.271s
+real	0m4.090s
+user	0m2.263s
+sys	0m2.270s
 .NET SDK:
  Version:           11.0.100
  Commit:            297acf930f
@@ -236,12 +236,10 @@ Download .NET:
   https://aka.ms/dotnet/download
 
 real	0m0.031s
-user	0m0.010s
-sys	0m0.011s
+user	0m0.016s
+sys	0m0.005s
 Updating and loading repositories:
- Fedora 45 - x86_64 - Updates                                                                                                                                               100% |  93.4 KiB/s |  19.2 KiB |  00m00s
- RPM Fusion for Fedora 45 - Nonfree - Updates                                                                                                                               100% |  41.3 KiB/s |   5.2 KiB |  00m00s
- RPM Fusion for Fedora 45 - Free - Updates                                                                                                                                  100% |  25.1 KiB/s |   3.2 KiB |  00m00s
+ Fedora 45 - x86_64 - Updates                                                                                                                                               100% | 478.2 KiB/s |  20.1 KiB |  00m00s
 Repositories loaded.
 Installed packages
 Name            : dotnet-sdk-11.0
@@ -268,11 +266,11 @@ Description     : The .NET SDK is a collection of command line applications to
                 : applications and micro-services.
 Vendor          : Fedora Project
 
-real	0m0.738s
-user	0m0.519s
-sys	0m0.203s
+real	0m1.023s
+user	0m0.600s
+sys	0m0.398s
 Updating and loading repositories:
-Last metadata expiration check: 0:00:00 ago on 2026-12-25 00:50:31.
+Last metadata expiration check: 0:00:01 ago on 2026-12-25 21:05:31.
 Repositories loaded.
 Matched fields: name
  dotnet-sdk-10.0.x86_64	.NET 10.0 Software Development Kit
@@ -284,7 +282,7 @@ Matched fields: name
  dotnet-sdk-dbg-10.0.x86_64	Managed debug symbols for the .NET 10.0 Software Development Kit
  dotnet-sdk-dbg-11.0.x86_64	Managed debug symbols for the .NET 11.0 Software Development Kit
 
-real	0m0.603s
-user	0m0.486s
-sys	0m0.167s
+real	0m0.842s
+user	0m0.592s
+sys	0m0.290s
 kushal@fedora:~/src/dotnet/terlingua$ 
